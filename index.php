@@ -16,7 +16,7 @@
 
     <style>
         :root {
-            --bg: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            --bg: linear-gradient(135deg, #091317, #203a43, #2c5364);
             --card: rgba(255,255,255,0.08);
             --text: #ffffff;
         }
